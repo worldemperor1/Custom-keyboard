@@ -74,7 +74,8 @@ The 2u stabilizers are overlapping with the diodes.
 
 * I realized that my bottom-left keys (such as "Ctrl", "Windows", and "Alt") were actually 1.25u, instead of 1u, so I had to redo the bottom row's layout.  
 
-* Finding a fitting tactile switch and its cap was difficult, so I changed the RGB toggle switch to a rotary encoder, which offers more flexibility for RGB control.  
+* Finding a tactile switch and its cap that fits my keyboard was difficult, so I changed the RGB toggle switch to a rotary encoder, which offers more control over RGB customization.  
+
 Here is the updated schematic:
 
 ![My new SCH](./svgs/4/my-keeb.svg)
@@ -119,7 +120,7 @@ Here is the updated schematic:
 
 ![Schematic](./svgs/6/SCH.png)
 
-* I redid my routing with the updated GPIO pins, made the routing cleaner, and routed the +5V copper traces. I also made them thicker than the data lines.
+* I redid my routing with the updated GPIO pins, made the routing cleaner, and routed the +5V power traces. I also made them thicker than the data lines.
 
 ![UpdatedPCB](./svgs/6/UpdatedPCB.png)
 
@@ -127,7 +128,7 @@ Here is the updated schematic:
 
 ![GND](./svgs/6/GND.png)
 
-**Here is the currently final version of my PCB:**  
+**Here is the current final version of my PCB:**  
 
 ![PCB](./svgs/6/PCB.png)
 
@@ -136,3 +137,25 @@ Here is the updated schematic:
 * Having a daisy chain for my RGB LEDs  could cause a voltage drop at the end of the chain, so I redid my routing and changed the +5v routing to a main line that branches off each into each row. 
 
 ![Branch](./svgs/6/Branch.png)
+
+## 7. Updated and fixed my routing (1 hour 10 mins)
+
+I took a small break and now I am back on this project! 
+
+**What I did:**
+
+* I redid my entire RGB layout. Instead of connecting the power trace to the RGB LEDs first, the trace now connects to the capacitor first. 
+
+* I made my GND trace wider to match my 0.4mm power trace width.
+
+![GND](./svgs/7/GND.png)
+
+* I moved some traces away from the stabilizer holes.  
+
+**Here is the current final version of my PCB:**
+
+![PCB](./svgs/7/PCB.png)
+
+**What I will do next:**
+
+* Start designing the keyboard case.
