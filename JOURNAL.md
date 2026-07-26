@@ -11,7 +11,7 @@ I am almost done with the schematic! I am only missing the footprints. I added R
 
 **Problems I encountered:**
 
-* I got stuck on the net labels and had to redo the circuits a few times. I didn't know how labels worked and thought I had to place one at each pin so it will automatically connect them all.
+* I got stuck on the net labels and had to redo the circuits a few times. I didn't know how labels worked and thought I had to place one at each pin so it would automatically connect them all.
 
 ![Labels](./svgs/1/Labels.png)
 
@@ -19,7 +19,7 @@ I am almost done with the schematic! I am only missing the footprints. I added R
 
 ![RGB](./svgs/1/RGB.png)
 
-* I also ran into some issues with formatting the journal markdown and committing on github.
+* I also ran into some issues with formatting the journal markdown and committing on Github.
 
 
 ## 2. Keyboard PCB (5 hours 54 mins)
@@ -104,19 +104,19 @@ Here is the updated schematic:
 
 ![Keyboard](./svgs/5/Keyboard.png)
 
-* My new routing is still problematic because the RGB GPIO pin on my Rasberry Pi is blocked by surrounding traces.
+* My new routing is still problematic because the RGB GPIO pin on my Raspberry Pi is blocked by surrounding traces.
 
 ![Routing](./svgs/5/Routing.png)
 
 **What I will do next:**
 
-* Swap my pin assignmnts on my Rasberry Pi in the schematic to match my current PCB layout and simplify the trace routing.
+* Swap my pin assignmnts on my Raspberry Pi in the schematic to match my current PCB layout and simplify the trace routing.
 
 ## 6. Fixed routing (6 hours 43 mins)
 
 **What I did:**
 
-* I updated my Rasberry Pi's schematic to match my PCB's layout.
+* I updated my Raspberry Pi's schematic to match my PCB's layout.
 
 ![Schematic](./svgs/6/SCH.png)
 
@@ -159,3 +159,23 @@ I took a small break and now I am back on this project!
 **What I will do next:**
 
 * Start designing the keyboard case.
+
+## 8. Bottom part of keyboard case (2 hours 41 mins)
+
+**What I did:**
+
+* I made the bottom case! However, I am still missing the screw holes and the USB port hole.  
+
+![Case](./svgs/8/Bottom%20case.png)
+
+**Problems I encountered:**
+
+* It took me a long time before figuring out how Onshape works. I was confused by the Part Studio, the Assembly, the in-context editing. I also couldn't find the buttons from the KEEB tutorial.
+
+* I didn't know how to align my sketch with the keyboard model, my sketch was somehow bound to the axis plane.
+
+![Plane](./svgs/8/Plane.png)
+
+* I made a few spacing errors. The Raspberry Pi was sticking out through the bottom of the case.
+
+![Raspi](./svgs/8/Raspi.png)
