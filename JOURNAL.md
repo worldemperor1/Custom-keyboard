@@ -74,7 +74,7 @@ The 2u stabilizers are overlapping with the diodes.
 
 * I realized that my bottom-left keys (such as "Ctrl", "Windows", and "Alt") were actually 1.25u, instead of 1u, so I had to redo the bottom row's layout.  
 
-* Finding a tactile switch and its cap that fits my keyboard was difficult, so I changed the RGB toggle switch to a rotary encoder, which offers more control over RGB customization.  
+* Finding a tactile switch and its cap that fits my keyboard was difficult, so I changed the RGB toggle switch to a rotary encoder, which gives me more control over RGB customization.  
 
 Here is the updated schematic:
 
@@ -179,3 +179,29 @@ I took a small break and now I am back on this project!
 * I made a few spacing errors. The Raspberry Pi was sticking out through the bottom of the case.
 
 ![Raspi](./svgs/8/Raspi.png)
+
+## 9. Updated my PCB and keyboard case (3 hours 5 mins)
+
+I asked a friend to review my PCB and made a few modifications to it.  
+
+I also currently have a dilemma regarding my keyboard case. I am not sure which material I should use for printing my case. Each material has its own pros and cons, and my design will be influenced by the choice I make. For example, I will have to add supports and grids to reduce warping, or split my case due to print dimension limits. Currently, I've just made my walls thinner.
+
+![Case](./svgs/9/Case.png)
+
+**What I did:**
+
+* I rounded the corners of my PCB.
+
+* I added stitching GND vias to prevent the copper islands from becoming isolated. The stitching vias are not really necessary for a keyboard, but since my ground planes are fragmented, adding a few vias wouldn't hurt.
+
+![GND](./svgs/9/GND.png)
+
+* I also added a level shifter for my RGB data routing. The LEDs could technically work without the level shifter, but since this is my first hardware project, I wanted to make sure it works without problems.
+
+![Level](./svgs/9/Level.png)  
+
+**Here are my new schematics:**
+
+![Keeb](./svgs/9/my-keeb.svg)
+
+![RGB](./svgs/9/my-keeb-RGB.svg)
