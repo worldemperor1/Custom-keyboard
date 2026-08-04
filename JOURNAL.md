@@ -2,8 +2,8 @@
 
 ## 1. Keyboard schematic (5 hours 17 mins)  
 
-![My Keyboard Schematic](./svgs/1/my-keeb.svg)
-![My RGB Schematic](./svgs/1/my-keeb-RGB.svg)
+![My Keyboard Schematic](./images/1/my-keeb.svg)
+![My RGB Schematic](./images/1/my-keeb-RGB.svg)
 
 **What I did:**
 
@@ -13,11 +13,11 @@ I am almost done with the schematic! I am only missing the footprints. I added R
 
 * I got stuck on the net labels and had to redo the circuits a few times. I didn't know how labels worked and thought I had to place one at each pin so it would automatically connect them all.
 
-![Labels](./svgs/1/Labels.png)
+![Labels](./images/1/Labels.png)
 
 * I also realized after copy-pasting all my RGB circuits that my capacitors weren't connected to my VDDs, so I had to manually rewire all 83 of them.
 
-![RGB](./svgs/1/RGB.png)
+![RGB](./images/1/RGB.png)
 
 * I also ran into some issues with formatting the journal markdown and committing on Github.
 
@@ -28,13 +28,13 @@ I am almost done with the schematic! I am only missing the footprints. I added R
 
 I messed up the grid and took too long before realizing it. I had to search online for the size of the keyboard and the keys and redo my layout.  
 
-![My Keyboard PCB halfway](./svgs/2/PCB_half.png) 
+![My Keyboard PCB halfway](./images/2/PCB_half.png) 
 
 **What I did:**
 
 * I added the footprints and placed the switches and the microcontroller on the PCB. 
 
-![My Keyboard PCB](./svgs/2/PCB.png)
+![My Keyboard PCB](./images/2/PCB.png)
 
 * I removed the extra switch and RGB I had. 
 
@@ -52,7 +52,7 @@ The microcontroller seems too close to the switches beside it.
 
 I added the diodes in my PCB and fixed a few switch alignments.
 
-![My Diodes PCB](./svgs/3/Diodes.png)
+![My Diodes PCB](./images/3/Diodes.png)
 
 **Problems I encountered:**
 
@@ -68,7 +68,7 @@ The 2u stabilizers are overlapping with the diodes.
 
 * I added the RGB LEDs and the capacitors in my PCB.
 
-![My RGB PCB](./svgs/4/RGB.png)
+![My RGB PCB](./images/4/RGB.png)
 
 * I fixed the overlapping issue by moving the diodes a bit further away from the 2u stabilizers. I also flipped the diodes on the back layer for a cleaner front layer.
 
@@ -78,13 +78,13 @@ The 2u stabilizers are overlapping with the diodes.
 
 Here is the updated schematic:
 
-![My new SCH](./svgs/4/my-keeb.svg)
+![My new SCH](./images/4/my-keeb.svg)
 
 
 **Problems I encountered:**
 * Managing the grid snapping and spacing for the capacitors was difficult when placing them to the left of the RGB LEDs. I ended up placing them underneath the RGB LEDs instead.
 
-![Grid](./svgs/4/Grid.png)
+![Grid](./images/4/Grid.png)
 
 
 ## 5. Routing the copper traces (6 hours 14 mins)
@@ -94,19 +94,19 @@ Here is the updated schematic:
 
 * I rotated the RGB LEDs and relocated the capacitors to the right side of the LEDs because routing took more steps with the capacitors underneath the RGB LEDs. 
 
-![Capacitor](./svgs/5/Capacitor.png)
+![Capacitor](./images/5/Capacitor.png)
 
 **Problems I encountered:**
 
 * I forgot I had to let the USB cable connector stick out of the PCB, so I had to redo the routing. 
 
-![USB](./svgs/5/USB.png)
+![USB](./images/5/USB.png)
 
-![Keyboard](./svgs/5/Keyboard.png)
+![Keyboard](./images/5/Keyboard.png)
 
 * My new routing is still problematic because the RGB GPIO pin on my Raspberry Pi is blocked by surrounding traces.
 
-![Routing](./svgs/5/Routing.png)
+![Routing](./images/5/Routing.png)
 
 **What I will do next:**
 
@@ -118,25 +118,25 @@ Here is the updated schematic:
 
 * I updated my Raspberry Pi's schematic to match my PCB's layout.
 
-![Schematic](./svgs/6/SCH.png)
+![Schematic](./images/6/SCH.png)
 
 * I redid my routing with the updated GPIO pins, made the routing cleaner, and routed the +5V power traces. I also made them thicker than the data lines.
 
-![UpdatedPCB](./svgs/6/UpdatedPCB.png)
+![UpdatedPCB](./images/6/UpdatedPCB.png)
 
 * I manually added via routing for my GND pins on the RGB LEDs and capacitors, which took a lot of time.
 
-![GND](./svgs/6/GND.png)
+![GND](./images/6/GND.png)
 
 **Here is the current final version of my PCB:**  
 
-![PCB](./svgs/6/PCB.png)
+![PCB](./images/6/PCB.png)
 
 **Problems I encountered:**
 
 * Having a daisy chain for my RGB LEDs  could cause a voltage drop at the end of the chain, so I redid my routing and changed the +5v routing to a main line that branches off each into each row. 
 
-![Branch](./svgs/6/Branch.png)
+![Branch](./images/6/Branch.png)
 
 ## 7. Updated and fixed my routing (1 hour 10 mins)
 
@@ -148,13 +148,13 @@ I took a small break and now I am back on this project!
 
 * I made my GND trace wider to match my 0.4mm power trace width.
 
-![GND](./svgs/7/GND.png)
+![GND](./images/7/GND.png)
 
 * I moved some traces away from the stabilizer holes.  
 
 **Here is the current final version of my PCB:**
 
-![PCB](./svgs/7/PCB.png)
+![PCB](./images/7/PCB.png)
 
 **What I will do next:**
 
@@ -166,7 +166,7 @@ I took a small break and now I am back on this project!
 
 * I made the bottom case! However, I am still missing the screw holes and the USB port hole.  
 
-![Case](./svgs/8/Bottom%20case.png)
+![Case](./images/8/Bottom%20case.png)
 
 **Problems I encountered:**
 
@@ -174,11 +174,11 @@ I took a small break and now I am back on this project!
 
 * I didn't know how to align my sketch with the keyboard model, my sketch was somehow bound to the axis plane.
 
-![Plane](./svgs/8/Plane.png)
+![Plane](./images/8/Plane.png)
 
 * I made a few spacing errors. The Raspberry Pi was sticking out through the bottom of the case.
 
-![Raspi](./svgs/8/Raspi.png)
+![Raspi](./images/8/Raspi.png)
 
 ## 9. Updated my PCB and keyboard case (3 hours 5 mins)
 
@@ -186,7 +186,7 @@ I asked a friend to review my PCB and made a few modifications to it.
 
 I also currently have a dilemma regarding my keyboard case. I am not sure which material I should use for printing my case. Each material has its own pros and cons, and my design will be influenced by the choice I make. For example, I will have to add supports and grids to reduce warping, or split my case due to print dimension limits. Currently, I've just made my walls thinner.
 
-![Case](./svgs/9/Case.png)
+![Case](./images/9/Case.png)
 
 **What I did:**
 
@@ -194,14 +194,55 @@ I also currently have a dilemma regarding my keyboard case. I am not sure which 
 
 * I added stitching GND vias to prevent the copper islands from becoming isolated. The stitching vias are not really necessary for a keyboard, but since my ground planes are fragmented, adding a few vias wouldn't hurt.
 
-![GND](./svgs/9/GND.png)
+![GND](./images/9/GND.png)
 
 * I also added a level shifter for my RGB data routing. The LEDs could technically work without the level shifter, but since this is my first hardware project, I wanted to make sure it works without problems.
 
-![Level](./svgs/9/Level.png)  
+![Level](./images/9/Level.png)  
 
 **Here are my new schematics:**
 
-![Keeb](./svgs/9/my-keeb.svg)
+![Keeb](./images/9/my-keeb.svg)
 
-![RGB](./svgs/9/my-keeb-RGB.svg)
+![RGB](./images/9/my-keeb-RGB.svg)
+
+## 10. Bottom case (7 hours 58 mins)
+
+It took me many hours to try different placements and designs to prevent potential warping. I sent my design to a few Slack channels for advice and I am currently waiting for replies. (I have also been quite busy recently, so this log covers the progress I made about 2 days ago.)
+
+**What I did:**
+
+* I removed the double wall and added a grid to the keyboard floor to prevent warping (hopefully). 
+
+![Grid](./images/10/grid.png)
+
+* I added screw pillars and a USB-C port hole. I also removed a few grids below the Raspberry Pi because of limited space.
+
+![keyboard](./images/10/keyboard.png)
+
+![Pico](./images/10/Pico.png)
+
+* I added 3D models in KiCad.
+
+![Kicad](./images/10/Kicad.png)
+
+**Problems I encountered:**
+
+* I redid the design of my screw pillars a couple of times. I started with something simple, but I forgot that my top pillar needed to be larger because of the heat-set inserts, which would have made my top walls too thin.
+
+![Cylinder2](./images/10/Cylinder2.png)
+
+![Screw](./images/10/Screw.png)
+
+* When I moved the cylinders outward, they created small gaps in the corners and along the grid. To fix this, I decided to make islands instead.
+
+![Cylinder1](./images/10/Cylinder1.png)
+
+![Gap1](./images/10/Gap.png)
+
+
+* I had some difficulty with the dimensions of the USB port because I am using a USB-C Raspberry Pi instead of the micro-USB version. It took me some time to find the dimensions online. Since I wasn't sure about the clearance and the top-mount design, I finally decided to go with a large rectangular hole with a wall just to keep the dust out.
+
+![USB](./images/10/USBport.png)
+
+![Fillet](./images/10/Fillet.png)
