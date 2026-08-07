@@ -246,3 +246,47 @@ It took me many hours to try different placements and designs to prevent potenti
 ![USB](./images/10/USBport.png)
 
 ![Fillet](./images/10/Fillet.png)
+
+## 11. Plate (6 hours 49 mins)
+
+This took me many more hours than what I logged. I didn't count the time spent researching, trying to figure out how to design a plate, and choosing material. 
+
+Making my plate out of fiberglass costs around 30$, which is quite expensive, so rip, I wasted all my time on Kicad. I decided to look into 3D printing instead.
+
+I quoted my plate design on JLCPCB 3D using SLS Nylon, which came out to a reasonable 13$. However, my plate is only 1.5mm thick, and JLCPCB requires a minimum thickness of 2 mm. I guess I will redesign my plate again. :(
+
+**What I did:**
+
+* I made my bottom case smaller and thinner to save money. I also discovered that, somehow, FDM printing is more expensive than SLS Nylon on JLCPCB 3D.
+
+![Bottom](./images/11/bottom.png)
+
+* I made a keyboard plate designed for top mounting. A potential issue is that, depending on the material I use, the center lacks screw supports and might bend downward.
+
+![Plate2](/./images/11/plate2.png)
+
+**Problems I encountered:**
+
+* I wasn't sure about the dimensions and tolerances for the switch holes. I tried different sizes and ended up using 14.1mm for the switch cutouts. Since I originally planned to make my plate out of fiberglass, I also had to make sure that the corners (designed with a 0.5 mm fillet) wouldn't overlap with the switches.
+
+![Fillet](./images/11/fillet.png)
+
+* I ran into many issues with the stabilizer holes. I couldn't find reliable dimensions online, so I had to use my 3D model to make custom-sized holes. I tried using a DXF file to generate a few sample holes, but they had strange dimensions (like 13.9955mm) and every line was broken with no constraints whatsoever. As a result, I had to manually redo my entire plate layout. Trying to fix the stabilizer holes was a nightmare because the lack of constraints made it impossible to figure out what was breaking.
+
+![stabs](./images/11/stabs.png)
+
+![hole](./images/11/hole.png)
+
+* I initially made my stabilizer holes in an "H" shape, but later I removed them because the thin section circled in blue (see image below) could easily break whether the plate was made of fiberglass or 3D printed.
+
+![H1](./images/11/H1.png)
+![Plate1](./images/11/plate1.png)
+![H2](./images/11/H2.jpg)
+
+* I wanted to check the price of a fiberglass plate first, so I exported my sketch to KiCad. Unfortunately, my sketch had broken lines in KiCad.
+
+![Kicad](./images/11/Kicad.png)
+
+![Kicad3d](./images/11/Kicad3d.png)
+
+
