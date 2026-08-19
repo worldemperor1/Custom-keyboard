@@ -289,9 +289,9 @@ I quoted my plate design on JLCPCB 3D using SLS Nylon, which came out to a reaso
 
 ![Kicad3d](./images/11/Kicad3d.png)
 
-## 12. Final design (hopefully) (7 hours 23)
+## 12. Final design (hopefully) (7 hours 23 minutes)
 
-I took some time off again. 
+I took some time off again, but now I am back!
 
 **What I did:**
 
