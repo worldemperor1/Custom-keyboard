@@ -289,4 +289,32 @@ I quoted my plate design on JLCPCB 3D using SLS Nylon, which came out to a reaso
 
 ![Kicad3d](./images/11/Kicad3d.png)
 
+## 12. Final design (hopefully) (7 hours 23)
 
+I took some time off again. 
+
+**What I did:**
+
+* I added a few supporting pillars to the bottom case.
+
+* I made a few changes to the keyboard dimensions, including the screw pillar height and the USB port hole.
+
+![bottom](./images/12/bottom.png)
+
+* I modified the top case design. I decided to change to an integrated plate.
+
+![top](./images/12/top.png)
+
+**Problems I encountered:**
+
+* I updated my PCB STEP file, and it broke everything. Fortunately, Onshape allowed me to create a branch from an earlier version, restoring my progress. I thought I had to redo everything. T-T
+
+![broken](./images/12/broken.png)
+![broken1](./images/12/broken1.png)
+
+* What took me so long was that I kept redoing and tweaking the design because it wasn't satisfactory. I was debating whether I should keep doing a top-mount or just go with an integrated-plate design. At least I've made a design that satisfies me.
+
+Here is the top-plate design that I abandoned: 
+
+![first](./images/12/first.png)
+![pillar](./images/12/pillar.png)
