@@ -1,4 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "marbastlib-mx") (type "KiCad") (uri "${KICAD10_3RD_PARTY}/symbols/com_github_ebastler_marbastlib/marbastlib-mx.kicad_sym") (options "") (descr ""))
-)
